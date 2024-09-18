@@ -63,6 +63,5 @@
      - crafting materials
 
 > [!Note]
-> To earn a top grade (90% or higher), students must embrace a growth mindset, which involves **going above and beyond the requirements.**
-Students can earn additional points by extending their projects beyond the required enhancements. This may include adding custom graphics, sound, additional levels, or other creative features. To be eligible for bonus points, **students must first meet up to 80% of the initial project requirements**. The primary focus should be on **ensuring the functionality and integration of the game systems** before adding any extra features.
+> Read the [ASSIGNMENT-GUIDELINES](./ASSIGNMENT-GUIDELINES)
 
