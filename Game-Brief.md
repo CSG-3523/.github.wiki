@@ -55,13 +55,13 @@
 
 ## Level Requirements
 
-> [!IMPORTANT]
+> [!Note]
 > The focus of this project is on developing and integrating the systems rather than detailed level design. Make use of free assets and simple level blackouts to develop the required systems. 
 
    - **Minimum of 2 Levels:** To showcase crafting mechanics, scene transitions, and the integration of the systems.
    - **Level Assets:** 
      - crafting materials
 
-> [!Note]
-> Read the [ASSIGNMENT-GUIDELINES](./ASSIGNMENT-GUIDELINES)
+> [!IMPORTANT]
+> Before starting this project read through the [**ASSIGNMENT GUIDELINES**](./ASSIGNMENT-GUIDELINES).
 
