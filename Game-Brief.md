@@ -1,16 +1,14 @@
-Game Brief: Spellcraft Quest
+**Title: **Untitled
 
-Title: Spellcraft Quest
+**Genre: **Crafting Adventure
 
-Genre: Crafting Adventure
+**Platform: **PC/Web
 
-Platform: PC/Web
+**Target Audience: **E for Everyone
 
-Target Audience: E for Everyone
+**Game Concept:** Spellcraft Quest is a 3D, third-person crafting adventure game where players explore various locations to collect ingredients and craft powerful spells or recipes. The game blends crafting mechanics with light environmental interactions and puzzles, offering both accessibility and engaging gameplay.
 
-Game Concept: Spellcraft Quest is a 3D, third-person crafting adventure game where players explore various locations to collect ingredients and craft powerful spells or recipes. The game blends crafting mechanics with light environmental interactions and puzzles, offering both accessibility and engaging gameplay.
-
-Premise: Players take on the role of an aspiring crafter (e.g., wizard, chemist, inventor, or chef) on a quest to decipher the ultimate recipe or spell that will invoke a foretold hero. Players explore enchanted locations, gather magical ingredients, and create potent spells to uncover the mysteries of the land.
+**Premise:** Players take on the role of an aspiring crafter (e.g., wizard, chemist, inventor, or chef) on a quest to decipher the ultimate recipe or spell that will invoke a foretold hero. Players explore enchanted locations, gather magical ingredients, and create potent spells to uncover the mysteries of the land.
 Key Systems to Implement
 
 1. Crafting System
