@@ -1,4 +1,4 @@
-## Objective
+## Overview
 
 - Create a series of interconnected levels for a prototype game where students apply common design patterns to implement core gameplay systems.
 - Use Unity’s built-in third-person controller or similar as a starting point but extend it with additional features that demonstrate their understanding of design patterns.
