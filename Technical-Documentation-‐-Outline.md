@@ -1,5 +1,4 @@
-## Technical Documentation Outline for Game Development Project
-
+## Sample Technical Document Outline
 ### **System Architecture**
 
 #### **Overview**
