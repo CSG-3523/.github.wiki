@@ -6,32 +6,40 @@
 
 **Target Audience:** E for Everyone
 
-**Game Concept:** A 3D, third-person crafting adventure game where players explore various locations to collect ingredients and craft powerful spells or recipes. The game blends crafting mechanics with light environmental interactions and puzzles, offering both accessibility and engaging gameplay.
-
-**Premise:** Players take on the role of an aspiring crafter (e.g., wizard, chemist, inventor, or chef) on a quest to decipher the ultimate recipe or spell that will invoke a foretold hero. Players explore enchanted locations, gather magical ingredients, and create potent spells to uncover the mysteries of the land.
+**Game Concept:** 
+A 3D, third-person crafting adventure game where players take on the role of an aspiring crafter (e.g., wizard, chemist, inventor, or chef) on a quest to decipher the ultimate recipe or spell that will invoke a foretold hero. The goal is to collect various ingredients and craft potions to solve puzzles and unlock new areas. Players interact with NPCs, solve light environmental puzzles, and gather resources to craft different types of potions.
 
 ## Key Systems to Implement
 
 ### 1. Crafting System
-   - **Purpose:** Manage the collection of resources and the crafting of items and spells.
-   - **Design Patterns:**
-     - **Factory Pattern:** Useful for creating different types of spells or crafted items based on the ingredients collected and the recipes used.
-     - **Object Pool Pattern:** Can manage reusable crafting materials or components to improve performance.
-   - **Features:** Includes resource collection, crafting recipes, item creation, and inventory integration. This system is central to the gameplay, enabling players to craft spells and items.
+- **Purpose:** Handle the crafting process where ingredients are combined to create potions, spells, or other items.
+- **Design Patterns:**
+    - Factory Pattern: Responsible for creating the crafted item based on the recipe and ingredients provided.
+    - Scriptable Objects: Define the crafting recipes, allowing easy updates and management of different crafting combinations.
+    - Observer Pattern: Updates the UI or other systems (e.g., progress indicators) based on the completion of crafting actions.
+- **Features:**
+    - Players select a recipe from their available options.
+    - The system checks if the required ingredients are available in the inventory.
+    - The crafting process produces the desired item (e.g., potion, spell) and updates the player’s inventory accordingly.
 
 ### 2. Resource Management System
-   - **Purpose:** Track and manage resources collected by the player.
-   - **Design Patterns:**
-     - **Singleton Pattern:** Ensures a single instance of the resource manager to maintain consistent resource tracking across different game areas.
-     - **Observer Pattern:** Updates the UI and other systems based on changes in resource quantities.
-   - **Features:** Includes tracking collected resources, updating resource counts, and managing resource usage in crafting. This system supports the crafting mechanics by providing necessary data.
+- **Purpose:** Manage the collection, storage, and usage of ingredients.
+- **Design Patterns:**
+    - Singleton Pattern: Ensures there’s a single instance managing the player’s inventory across different scenes or areas.
+    - Object Pool Pattern: Reuses ingredient objects to optimize memory and performance, particularly for commonly gathered resources.
+    - Scriptable Objects: Define ingredients and their attributes (e.g., rarity, type, and properties).
+- **Features:**
+    - Players collect ingredients from the environment.
+    - The system tracks ingredient quantities in the player’s inventory.
+    - Object pooling ensures efficient memory usage by reusing ingredient objects when they are collected or used.
 
 ### 3. Simple Puzzle System
    - **Purpose:** Implement basic puzzles that integrate with crafting and exploration.
    - **Design Patterns:**
-     - **Command Pattern:** Allows encapsulation of puzzle interactions as commands, facilitating flexibility and future expansions.
-     - **State Pattern:** Can manage different states of puzzles and their solutions, providing a structured approach to puzzle interactions.
-   - **Features:** Basic puzzles that may provide resources, clues, or other benefits when solved, enhancing the crafting progression and exploration.
+     - **Command Pattern:** Handles puzzle interactions and actions as commands, enabling flexible puzzle mechanics.
+     - **State Pattern:** Manages the different states of puzzles (e.g., solved, unsolved).
+     - **Interface/Abstract Class:** Defines common behaviors for all puzzles, allowing for flexibility and extensibility.
+   - **Features:** Basic puzzles that may provide resources, clues, or other benefits when solved, enhancing crafting progression and exploration. This system could include various types of puzzles that utilize the defined interface and abstract class for shared functionality.
 
 ### 4. Scene Management System
    - **Purpose:** Handle transitions between different locations or scenes within the game.
@@ -44,8 +52,7 @@
    - **Purpose:** Display relevant game information such as crafting progress, inventory, and puzzle status.
    - **Design Patterns:**
      - **Observer Pattern:** Updates UI elements based on changes in the game state, such as resource collection or crafting progress.
-     - **Command Pattern:** Can be used to handle UI interactions and user inputs flexibly.
-   - **Features:** Includes crafting UI, resource display, and integration with other systems for real-time updates. This system is crucial for providing feedback and information to players.
+   - **Features:** The UI shows real-time updates on the player's inventory, potion crafting progress, and available puzzles, integrating with other systems to provide essential feedback to the player.
 
 ### 6. Audio System
    - **Purpose:** Manage sound effects and background music throughout the game.
