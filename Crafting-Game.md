@@ -105,31 +105,19 @@ In the game production pipeline, a key deliverable of the Concept Stage is the *
 After reviewing the game design brief, the development team begins mapping out the core mechanics of your game using flow charts. Flow charts are visual diagrams that depict the sequence of steps and decisions within the game process. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
 
 ### :star: A. Creating the Main Gameplay Flowcharts
-1. **Outline the Core Gameplay Mechanics**
-     - **Identify Core Shooting Mechanic**
-         - Define how the shooting system works, including how the player fires projectiles and interacts with the environment or obstacles.
-         - Include how player controls (movement and firing) are integrated into gameplay.
-     - **Spawn and Interaction Flow**
-         - Outline the logic for spawning enemies or obstacles.
-         - Show how objects will interact with the player and how the player can overcome them through shooting or evasion.
-     - **Timed Events and Randomization**
-         - Consider how timed events (e.g., waves of enemies or power-ups) are triggered.
-         - Integrate random elements to ensure variety, such as randomly spawning obstacles or power-ups.
-     - **Progression and Level Structure**
-         - Show how the player progresses through levels, including level transitions and difficulty scaling.
-         - Plan for tracking player progress, score, and game state (e.g., winning or losing conditions).
-     - **User Interface and Feedback**
-         - Highlight how feedback is given to the player, such as score display, health, and level progress.
-         - Include any start/end screens and the flow for navigating through menus.
+
+1. Outline the Core Gameplay Mechanics
+   - Based on your game design brief, identify the key gameplay elements and loops.
+   - Consider how players will interact with crafting systems, puzzles, and environmental elements.
 
 2. **Use Draw.io for Flowchart Creation**
    - Use [**draw.io**](https://www.draw.io/) to create visual flowcharts that represent your puzzle game’s mechanics.
    - Ensure the flowcharts are clear, simple, and represent the player's journey and puzzle-solving process.
 
 3. **Create Key Flowcharts**
-   - **Puzzle Flowchart:** Visualize how players interact with puzzles and the step-by-step progression.
-   - **Obstacle Flowchart:** Map out how obstacles appear in the game, their triggers, and their effects on gameplay.
-   - **Feedback Flowchart:** Outline how and when the game provides feedback (e.g., visual cues, sounds) to players during puzzles.
+     - **Crafting Flowchart:** Visualize how players interact with crafting systems and the progression of item creation.
+     - **Puzzle Flowchart:** Map out how puzzles are integrated with crafting and resource collection.
+     - **Resource Management Flowchart**: Outline how resources are collected, managed, and utilized in crafting.
    
 4. **Document Flowcharts in the Wiki**
    - Post your flowcharts in a dedicated [**wiki page**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis)  titled **"Gameplay Flowcharts"**.
