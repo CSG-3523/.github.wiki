@@ -109,7 +109,7 @@ To keep your design focused, narrow your game down to one primary mechanic (e.g.
 In the game production pipeline, a key deliverable of the Concept Stage is the **game design brief**. This document summarizes the overall game design, highlighting the essential elements that need to be created and developed. It is crucial for everyone involved in the production, to review and fully understand the details and objectives outlined in the brief. This understanding will provide a solid foundation for your work and ensure clarity on what needs to be developed for the prototype.
 
 2. **Develop Your Game Design Brief as a Wiki Page**
-   - Build upon the baseline [brief](https://github.com/CSG-3523/.github/wiki/Game-Brief)
+   - Build upon the baseline [**brief**](https://github.com/CSG-3523/.github/wiki/Game-Brief)
    - Complete a [**game design brief using the following template**](https://github.com/csg-utulsa/.github/wiki/Game-Brief-Template)
    - Write this brief as a [**wiki page**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis) in your project repository. [**See wiki instructions here**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis). 
 3. **Submit for Review**
