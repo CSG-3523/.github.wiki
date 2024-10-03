@@ -46,20 +46,26 @@ Your game must incorporate the following key systems and design patterns from yo
      - **Interface/Abstract Class:** Defines common behaviors for all puzzles, allowing for flexibility and extensibility.
    - **Features:** Basic puzzles that may provide resources, clues, or other benefits when solved, enhancing crafting progression and exploration. This system could include various types of puzzles that utilize the defined interface and abstract class for shared functionality.
 
-### 4. Scene Management System
+### 4. Interactable System
+    - **Purpose:** Implement useful interactions with various objects in the game world, enhancing gameplay through exploration and engagement.
+    - **Design Patterns:**
+      - **Interface:** Defines common behaviors for all interactable objects, ensuring that any object can be interacted with consistently.
+      - **Observer Pattern:** Notifies other systems (like the UI or Audio System) about interactions, allowing for real-time updates when a player interacts with an object.
+
+### 5. Scene Management System
    - **Purpose:** Handle transitions between different locations or scenes within the game.
    - **Design Patterns:**
      - **Singleton Pattern:** Manages scene transitions and game state in a centralized manner to ensure smooth loading and saving.
      - **State Pattern:** Used to manage different states of the game world, such as active or paused scenes.
    - **Features:** Includes handling scene transitions, saving/loading game progress, and managing scene-specific settings. This is essential for managing the game world’s flow.
 
-### 5. UI System
+### 6. UI System
    - **Purpose:** Display relevant game information such as crafting progress, inventory, and puzzle status.
    - **Design Patterns:**
      - **Observer Pattern:** Updates UI elements based on changes in the game state, such as resource collection or crafting progress.
    - **Features:** The UI shows real-time updates on the player's inventory, potion crafting progress, and available puzzles, integrating with other systems to provide essential feedback to the player.
 
-### 6. Audio System
+### 7. Audio System
    - **Purpose:** Manage sound effects and background music throughout the game.
    - **Design Patterns:**
      - **Singleton Pattern:** Ensures consistent audio management across scenes with a single audio manager instance.
