@@ -48,7 +48,7 @@ Your game must incorporate the following key systems and design patterns from yo
 
 ### 4. Interactable System
     - **Purpose:** Implement useful interactions with various objects in the game world, enhancing gameplay through exploration and engagement.
-    - **Design Patterns:**
+    - **Design Patterns:** 
       - **Interface:** Defines common behaviors for all interactable objects, ensuring that any object can be interacted with consistently.
       - **Observer Pattern:** Notifies other systems (like the UI or Audio System) about interactions, allowing for real-time updates when a player interacts with an object.
 
