@@ -47,11 +47,14 @@ Your game must incorporate the following key systems and design patterns from yo
    - **Features:** Basic puzzles that may provide resources, clues, or other benefits when solved, enhancing crafting progression and exploration. This system could include various types of puzzles that utilize the defined interface and abstract class for shared functionality.
 
 ### 4. Interactable System
-- **Purpose:** Implement useful interactions with various objects in the game world, enhancing gameplay through exploration and engagement.
-- **Design Patterns:** 
-  - **Interface:** Defines common behaviors for all interactable objects, ensuring that any object can be interacted with consistently.
-  - **Observer Pattern:** Notifies other systems (like the UI or Audio System) about interactions, allowing for real-time updates when a player interacts with an object.
-
+   - **Purpose:** Implement useful interactions with various objects in the game world, enhancing gameplay through exploration and engagement.
+   - **Design Patterns:** 
+     - **Interface:** Defines common behaviors for all interactable objects, ensuring that any object can be interacted with consistently.
+     - **Observer Pattern:** Notifies other systems (like the UI or Audio System) about interactions, allowing for real-time updates when a player interacts with an object.
+  - **Features:**
+    - **Interaction Detection:** Players can interact with nearby objects using a specific input (e.g., pressing a key), which triggers the corresponding interaction method.
+    - **Variety of Interactions** Different types of interactable objects (e.g., NPCs, chests, levers) can have unique interaction behaviors while adhering to a common interface.
+    - **Visual Feedback:** Objects provide visual cues to indicate they are interactable, such as highlights or prompts, improving player awareness.
 
 ### 5. Scene Management System
    - **Purpose:** Handle transitions between different locations or scenes within the game.
