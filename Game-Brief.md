@@ -6,8 +6,14 @@
 
 **Target Audience:** E for Everyone
 
-**Game Concept:** 
+### Game Concept:
 A 3D, third-person crafting adventure game where players take on the role of an aspiring crafter (e.g., wizard, chemist, inventor, or chef) on a quest to decipher the ultimate recipe or spell that will invoke a foretold hero. The goal is to collect various ingredients and craft potions to solve puzzles and unlock new areas. Players interact with NPCs, solve light environmental puzzles, and gather resources to craft different types of potions.
+
+**X-Statement:**  
+Craft a short, engaging tagline or statement that encapsulates the game's theme or primary goal (similar to a marketing pitch).
+
+#### Game Premise: 
+Write a brief overview of your game’s theme, including the setting, main character(s), and the player's role, capturing the essence of the story in a few sentences.
 
 ### Game Level Requirements
 - Minimum of 2 levels featuring unique environments for crafting and exploration.
