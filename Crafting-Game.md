@@ -75,6 +75,8 @@ Your game must incorporate the following key systems and design patterns from yo
      - **Singleton Pattern:** Ensures consistent audio management across scenes with a single audio manager instance.
    - **Features:** Includes background music, sound effects, volume control, and audio settings. This system enhances the immersive experience of the game.
 
+> [!CAUTION]
+> Before starting this project read through the [**ASSIGNMENT GUIDELINES**](https://github.com/csg-utulsa/.github/wiki/ASSIGNMENT-GUIDELINES).
 
 ## :bangbang: DELIVERABLES
 
