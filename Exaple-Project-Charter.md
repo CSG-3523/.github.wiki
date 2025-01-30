@@ -10,7 +10,8 @@
 
 ## 💡 Project Overview
 **Purpose:**  
-One Wild Night is a casual yet challenging survival game where players engage in resource gathering, crafting, and exploration in a dynamic forest environment. Players must gather materials like wood, food, and water while managing their hunger, warmth, and stamina to survive. While the game is approachable, players will face occasional threats from wildlife, requiring quick thinking and strategic use of non-lethal tools to stay safe.  
+One Wild Night is a casual yet challenging survival game where players engage in resource gathering, crafting, and exploration in a dynamic forest environment. Players must gather materials like wood, food, and water while managing their hunger, warmth, and stamina to survive. While the game is approachable, players will face occasional threats from wildlife, requiring quick thinking and strategic use of non-lethal tools to stay safe. 
+ 
 Designed for players who enjoy a relaxed pace of exploration and crafting, the game incorporates survival mechanics that demand attention without creating overwhelming pressure. The purpose of the project is to offer an engaging experience where players balance the joy of discovery with the challenge of staying alive, ultimately creating a fun and rewarding journey through an ever-changing wilderness.
 
 **Team Members & Responsibilities:**  
