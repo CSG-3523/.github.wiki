@@ -1,12 +1,12 @@
 **Title:** One Wild Night  
 **Genre:** Casual Survival Crafting  
-**Platform:** PC/Web 
+**Platform:** PC/Web   
 **Target Audience:** Players who enjoy survival and crafting mechanics with a relaxed pace, aged 13+
 ### **Game Concept:**  
 One Wild Night is a casual yet engaging survival game where players explore a dynamic wilderness while managing survival needs like food, water, warmth, and stamina. The gameplay emphasizes crafting and resource gathering, with occasional threats from wildlife requiring strategic use of non-lethal tools. The game aims to provide a balance between peaceful exploration and brief moments of tense action, offering a rewarding survival experience in a beautiful, ever-changing forest environment.
 
 ### **X-Statement:**  
-*Survive the night, craft your tools, and conquer the wild.*
+*Squirrels, raccoons, and bears, oh my! Can you craft your survival and make it through the night to tell the tale of your One Wild Night?*
 
 ### **Game Premise:**  
 The player takes on the role of a lone adventurer stranded in a sprawling forest. The objective is to survive the wilderness by gathering resources, crafting tools, and managing basic survival needs like hunger, warmth, and health. The player will encounter various wildlife, some of which pose a threat, requiring clever use of non-lethal defenses to remain safe. The game combines calm exploration and crafting with occasional strategic combat, offering an immersive survival experience.
