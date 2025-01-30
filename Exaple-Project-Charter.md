@@ -1,7 +1,7 @@
 # 🏕️ One Wild Night
 **Last Updated:** Today
 
-| **Details**            | **Descirption**                                 |
+|        |                               |
 |-------------------------|----------------------------------------------|
 | **Project Name**        | One Wild Night                               |
 | **Project owner**       | Who has the main responsibility for decision making |
