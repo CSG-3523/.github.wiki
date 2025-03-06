@@ -375,7 +375,5 @@ public class Subscriber : MonoBehaviour
 }
 
 ```
-#### Refer to E-Book and [See this video for a quick overview](https://youtu.be/2COJ7hYGkt8?si=JaP6d6p9SVibo9C1)
+#### Refer to E-Book
 ---
-
-### **For more details, refer to your reading materials.**
