@@ -9,6 +9,22 @@ Consistent naming improves readability and maintainability. Follow best practice
 - **Namespaces:** Organize code to prevent conflicts.  
 
 ---
+## **2. Game Loops**  
+ **Game Loop vs. Interaction Loop**: The game loop is the core cycle that drives gameplay, ensuring seamless player interaction, decision-making, and feedback, while the interaction loop covers broader player-game system interactions.  
+- **Core Game Loop**:  
+  - **Decision**: Player makes a choice.  
+  - **Game Reaction**: The game processes the choice.  
+  - **Feedback**: The game responds to the player.  
+  - **Repeat**: The cycle continues until progress is made.  
+- **Object Interaction Loops**: Smaller loops control object behavior (e.g., a key’s spawning, collision, and destruction).  
+- **Unity and Game Loops**: Unity’s script lifecycle integrates with the game loop through key functions:  
+  - **Initialization**: `Awake()`, `Start()` (object setup).  
+  - **Main Loop**: `Update()`, `FixedUpdate()` (gameplay execution).  
+  - **Final Adjustments**: `LateUpdate()` (camera, animations).  
+  - **Cleanup**: `OnDestroy()` (removing objects).  
+- **Micro-Loops for Objects**: Every object follows its own lifecycle, reacting to inputs, collisions, and world interactions within the broader game loop. 
+
+---
 
 ## **2. Script Templates**  
 Unity provides default templates for script creation, ensuring standard structure and formatting. 
