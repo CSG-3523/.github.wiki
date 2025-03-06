@@ -241,10 +241,8 @@ Ensures only one instance of a class exists, commonly used for managing global s
 ```csharp
 public class GameManager  
 {  
-   // Static instance that holds the reference to the GameManager
     private static GameManager _instance;  
-    
-    // Public property to access the GameManager instance
+
     public static GameManager Instance
     {
         get{return _instance;}
@@ -252,19 +250,15 @@ public class GameManager
 
      void Awake()
      {
-        // If no instance exists, assign this instance
         if (_instance == null)
         {
             _instance = this;
         }
-        // If an instance already exists and it's not this one, destroy the new instance to maintain the GameManager
         else if (_instance != this)
         {
-            Destroy(gameObject); // Ensure that only the original GameManager exist instance persistsinstance persists
-        }//end if (_instance == null)
-        
-        // Log the current instance for debugging purposes
-        Debug.Log(_instance);
+            Destroy(gameObject);
+        }
+     }
 
 }
 ```
@@ -276,40 +270,63 @@ Allows an object’s behavior to change dynamically based on its internal state.
 
 ✅ **Example:**  
 ```csharp
-public interface IPlayerState  
-{  
-    void Handle();  
+using System;
+
+public enum GameState
+{
+    Running,
+    Jumping,
+    Idle,
 }
 
-public class RunningState : IPlayerState  
-{  
-    public void Handle() { Console.WriteLine("Player is running!"); }  
-}
+public class Player
+{
+    private GameState _currentState;
 
-public class JumpingState : IPlayerState  
-{  
-    public void Handle() { Console.WriteLine("Player is jumping!"); }  
-}
+    public void SetState(GameState state)
+    {
+       _currentState = state;
+    }
 
-public class Player  
-{  
-    private IPlayerState _state;  
-
-    public void SetState(IPlayerState state)  
-    {  
-        _state = state;  
-    }  
-
-    public void PerformAction()  
-    {  
-        _state.Handle();  
-    }  
+    public void PerformAction()
+    {
+        // Full switch statement for handling all game states
+        switch (_currentState)
+        {
+            case GameState.Running:
+                Console.WriteLine("Player is running!");
+                break;
+            case GameState.Jumping:
+                Console.WriteLine("Player is jumping!");
+                break;
+            case GameState.Idle:
+                Console.WriteLine("Player is idle.");
+                break;
+            default:
+                Console.WriteLine("Unknown state.");
+                break;
+        }
+    }
 }
 
 // Usage:
-Player player = new Player();
-player.SetState(new RunningState());
-player.PerformAction();
+class Program
+{
+    static void Main()
+    {
+        var player = new Player();
+        
+        player.SetState(GameState.Running);
+        player.PerformAction();
+
+        player.SetState(GameState.Jumping);
+        player.PerformAction();
+        
+        player.SetState(GameState.Idle);
+        player.PerformAction();
+    }
+}
+
 ```
 
 ---
