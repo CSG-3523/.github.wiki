@@ -7,7 +7,7 @@ Consistent naming improves readability and maintainability. Follow best practice
 - **Variables:** camelCase for locals, `_camelCase` for private, `PascalCase` for public.  
 - **Boolean Naming:** Reflects true/false state (`IsPlayerAlive`).  
 - **Namespaces:** Organize code to prevent conflicts.  
-
+[Read More on Naming Conventions](https://getcreativetoday.com/GCT-Unity/project-management/namespaces)
 ---
 ## **2. Game Loops**  
  **Game Loop vs. Interaction Loop**: The game loop is the core cycle that drives gameplay, ensuring seamless player interaction, decision-making, and feedback, while the interaction loop covers broader player-game system interactions.  
@@ -24,16 +24,18 @@ Consistent naming improves readability and maintainability. Follow best practice
   - **Cleanup**: `OnDestroy()` (removing objects).  
 - **Micro-Loops for Objects**: Every object follows its own lifecycle, reacting to inputs, collisions, and world interactions within the broader game loop. 
 
+[Read More on Game Loops](https://getcreativetoday.com/GCT-Unity/game-design/game-science/game-loop)
 ---
 
-## **2. Script Templates**  
+## **3. Script Templates**  
 Unity provides default templates for script creation, ensuring standard structure and formatting. 
 Key placeholders include:  
 - `#SCRIPTNAME#`: Inserts the script file name.  
 - `#ROOTNAMESPACEBEGIN#/#ROOTNAMESPACEEND#`: Manages namespaces in Unity.  
+[Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/programming/script-templates)
 ---
 
-## **3. SOLID Principles**  
+## **4. SOLID Principles**  
 The SOLID principles are fundamental to writing scalable, maintainable, and flexible code.  
 
 ### **S - Single Responsibility Principle (SRP)**  
@@ -218,7 +220,7 @@ This prevents the `Player` class from using different weapon types without modif
 
 ---
 
-## **4. Abstract Classes & Interfaces**  
+## **5. Abstract Classes & Interfaces**  
 - **Abstract Classes:** Provide shared behavior but cannot be instantiated. Useful for base functionality.  
 - **Interfaces:** Define a contract for multiple classes to follow without enforcing shared implementation.  
 
@@ -250,7 +252,7 @@ public class Enemy : IDamageable
 
 ---
 
-## **5. Singleton Pattern**  
+## **6. Singleton Pattern**  
 Ensures only one instance of a class exists, commonly used for managing global states like configuration or logging.  
 
 ✅ **Good Example:**  
@@ -281,14 +283,14 @@ public class GameManager
 
 ---
 
-## **6. State Pattern**  
+## **7. State Pattern**  
 Allows an object’s behavior to change dynamically based on its internal state.  
 
 ✅ **Example:**  
 ```csharp
 using System;
 
-public enum GameState
+public enum PlayerState
 {
     Running,
     Jumping,
@@ -297,100 +299,78 @@ public enum GameState
 
 public class Player
 {
-    private GameState _currentState;
+    private PlayerState _currentState;
 
-    public void SetState(GameState state)
+    public void SetState(PlayerState state)
     {
        _currentState = state;
     }
+
+    void Start()
+    {
+      SetState(Idle);
+    }
+ 
 
     public void PerformAction()
     {
         // Full switch statement for handling all game states
         switch (_currentState)
         {
-            case GameState.Running:
-                Console.WriteLine("Player is running!");
+            case PlayerState.Running:
+                Debug.Log("Player is running!");
                 break;
-            case GameState.Jumping:
-                Console.WriteLine("Player is jumping!");
+            case PlayerState.Jumping:
+                Debug.Log("Player is jumping!");
                 break;
-            case GameState.Idle:
-                Console.WriteLine("Player is idle.");
+            case PlayerState.Idle:
+                Debug.Log("Player is idle.");
                 break;
             default:
-                Console.WriteLine("Unknown state.");
+                Debug.Log("Unknown state.");
                 break;
         }
     }
+
+
 }
 
-// Usage:
-class Program
-{
-    static void Main()
-    {
-        var player = new Player();
-        
-        player.SetState(GameState.Running);
-        player.PerformAction();
-
-        player.SetState(GameState.Jumping);
-        player.PerformAction();
-        
-        player.SetState(GameState.Idle);
-        player.PerformAction();
-    }
-}
 
 ```
 
 ---
 
-## **7. Observer Pattern**  
+## **8. Observer Pattern**  
 Defines a one-to-many relationship where changes in one object notify dependent objects.  
 
 ✅ **Example:**  
 ```csharp
 // Event definition
-public class GameObject
+public class Broadcaster: MonoBehaviour
 {
-    // Define the event. This is the action or signal.
-    public event Action ThingHappened;
+    public static event Action EventNotification;
 
-    // Event-raising method. This method triggers the event.
-    public void DoThing()
+    void Start()
     {
-        Console.WriteLine("The thing has happened!");
-        // Raising the event and notifying subscribers
-        ThingHappened?.Invoke();
+        EventNotification?.Invoke();
     }
 }
 
-// Event handler. This is the logic that will be executed in response to the event.
-public class EventListener
+public class Subscriber : MonoBehaviour
 {
-    // The event handler method. Prefixed with "On" as per the convention.
-    public void OnThingHappened()
+    void OnEnable()
     {
-        Console.WriteLine("The event handler is running in response to the event.");
+        Broadcaster.EventNotification += OnEventNotification;
     }
-}
 
-// Usage
-public class Program
-{
-    public static void Main(string[] args)
+    void OnDisable()
     {
-        // Create instances of the game objects and the event listener
-        GameObject gameObject = new GameObject();
-        EventListener eventListener = new EventListener();
+        Broadcaster.EventNotification -= OnEventNotification;
+    }
 
-        // Subscribe to the event
-        gameObject.ThingHappened += eventListener.OnThingHappened;
-
-        // Invoke the event-raising method
-        gameObject.DoThing();
+    void OnEventNotification()
+    {
+        Debug.Log("When event notification is received, subscriber does the thing");
     }
 }
 
