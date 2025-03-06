@@ -7,7 +7,7 @@ Consistent naming improves readability and maintainability. Follow best practice
 - **Variables:** camelCase for locals, `_camelCase` for private, `PascalCase` for public.  
 - **Boolean Naming:** Reflects true/false state (`IsPlayerAlive`).  
 - **Namespaces:** Organize code to prevent conflicts.  
-[Read More on Naming Conventions](https://getcreativetoday.com/GCT-Unity/project-management/namespaces)
+#### [Read More on Naming Conventions](https://getcreativetoday.com/GCT-Unity/project-management/namespaces)
 ---
 ## **2. Game Loops**  
  **Game Loop vs. Interaction Loop**: The game loop is the core cycle that drives gameplay, ensuring seamless player interaction, decision-making, and feedback, while the interaction loop covers broader player-game system interactions.  
@@ -23,8 +23,7 @@ Consistent naming improves readability and maintainability. Follow best practice
   - **Final Adjustments**: `LateUpdate()` (camera, animations).  
   - **Cleanup**: `OnDestroy()` (removing objects).  
 - **Micro-Loops for Objects**: Every object follows its own lifecycle, reacting to inputs, collisions, and world interactions within the broader game loop. 
-
-[Read More on Game Loops](https://getcreativetoday.com/GCT-Unity/game-design/game-science/game-loop)
+#### [Read More on Game Loops](https://getcreativetoday.com/GCT-Unity/game-design/game-science/game-loop)
 ---
 
 ## **3. Script Templates**  
@@ -32,7 +31,7 @@ Unity provides default templates for script creation, ensuring standard structur
 Key placeholders include:  
 - `#SCRIPTNAME#`: Inserts the script file name.  
 - `#ROOTNAMESPACEBEGIN#/#ROOTNAMESPACEEND#`: Manages namespaces in Unity.  
-[Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/programming/script-templates)
+#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/programming/script-templates)
 ---
 
 ## **4. SOLID Principles**  
@@ -218,6 +217,7 @@ public class Player
 ```
 This prevents the `Player` class from using different weapon types without modifying it.  
 
+#### Refer to E-Book and [See this video for a quick overview](https://youtu.be/2COJ7hYGkt8?si=JaP6d6p9SVibo9C1)
 ---
 
 ## **5. Abstract Classes & Interfaces**  
@@ -249,7 +249,7 @@ public class Enemy : IDamageable
     public void TakeDamage(int amount) { Console.WriteLine($"Enemy took {amount} damage!"); }  
 }
 ```
-
+#### Refer to E-Book and [See this video for a quick overview](https://youtu.be/50_qBoKGKxs?si=SRnQvZfyhKCq_wVt)
 ---
 
 ## **6. Singleton Pattern**  
@@ -280,7 +280,7 @@ public class GameManager
 
 }
 ```
-
+#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/design-patterns/creational/singleton)
 ---
 
 ## **7. State Pattern**  
@@ -337,7 +337,7 @@ public class Player
 
 
 ```
-
+#### Refer to E-Book
 ---
 
 ## **8. Observer Pattern**  
@@ -375,7 +375,7 @@ public class Subscriber : MonoBehaviour
 }
 
 ```
-
+#### Refer to E-Book and [See this video for a quick overview](https://youtu.be/2COJ7hYGkt8?si=JaP6d6p9SVibo9C1)
 ---
 
 ### **For more details, refer to your reading materials.**
