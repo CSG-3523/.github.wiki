@@ -241,18 +241,31 @@ Ensures only one instance of a class exists, commonly used for managing global s
 ```csharp
 public class GameManager  
 {  
+   // Static instance that holds the reference to the GameManager
     private static GameManager _instance;  
-    private GameManager() { }  
+    
+    // Public property to access the GameManager instance
+    public static GameManager Instance
+    {
+        get{return _instance;}
+     }
 
-    public static GameManager Instance  
-    {  
-        get  
-        {  
-            if (_instance == null)  
-                _instance = new GameManager();  
-            return _instance;  
-        }  
-    }  
+     void Awake()
+     {
+        // If no instance exists, assign this instance
+        if (_instance == null)
+        {
+            _instance = this;
+        }
+        // If an instance already exists and it's not this one, destroy the new instance to maintain the GameManager
+        else if (_instance != this)
+        {
+            Destroy(gameObject); // Ensure that only the original GameManager exist instance persistsinstance persists
+        }//end if (_instance == null)
+        
+        // Log the current instance for debugging purposes
+        Debug.Log(_instance);
+
 }
 ```
 
