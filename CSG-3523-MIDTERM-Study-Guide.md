@@ -7,7 +7,7 @@ Consistent naming improves readability and maintainability. Follow best practice
 - **Variables:** camelCase for locals, `_camelCase` for private, `PascalCase` for public.  
 - **Boolean Naming:** Reflects true/false state (`IsPlayerAlive`).  
 - **Namespaces:** Organize code to prevent conflicts.  
-#### [Read More on Naming Conventions](https://getcreativetoday.com/GCT-Unity/project-management/namespaces)
+#### [Read More on Naming Conventions](https://getcreativetoday.com/GCT-Unity/unity-programming/project-management/namespaces)
 ---
 ## **2. Game Loops**  
  **Game Loop vs. Interaction Loop**: The game loop is the core cycle that drives gameplay, ensuring seamless player interaction, decision-making, and feedback, while the interaction loop covers broader player-game system interactions.  
@@ -31,7 +31,7 @@ Unity provides default templates for script creation, ensuring standard structur
 Key placeholders include:  
 - `#SCRIPTNAME#`: Inserts the script file name.  
 - `#ROOTNAMESPACEBEGIN#/#ROOTNAMESPACEEND#`: Manages namespaces in Unity.  
-#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/programming/script-templates)
+#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/unity-programming/programming/script-templates)
 ---
 
 ## **4. SOLID Principles**  
@@ -280,7 +280,7 @@ public class GameManager
 
 }
 ```
-#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/design-patterns/creational/singleton)
+#### [Read More on Script Templates](https://getcreativetoday.com/GCT-Unity/game-systems/design-patterns/creational/singleton)
 ---
 
 ## **7. State Pattern**  
