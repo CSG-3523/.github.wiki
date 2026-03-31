@@ -59,3 +59,13 @@ Implements behavior-driven animals that react to the player. Instead of combat, 
 ### Save/Load System
 
 Ensures persistence of player progress, inventory, and world state, allowing for long-term progression.
+
+
+---
+|System | Direct Reference (Hard) | Interface/Contract (Soft) | Event Bus (Blind)
+-- | -- | -- | --
+Inventory | ItemAsset (SO) | IManagedUI, IDataPersistence | OnItemAdded
+Player | None | IInteractable, IManagedUI (HUD) | OnStaminaChanged
+UI Manager | UIAssetData | IManagedUI | OnStateChanged
+Resources | None | ICollectable | OnWeatherChanged
+Survival | None | IManagedUI, IDataPersistence | OnItemConsumed
