@@ -26,7 +26,11 @@ This design ensures that **systems remain modular for maintainability**, yet the
 
 ### Game Manager
 
-The Game Manager acts as the central coordinator of global state. It tracks time progression, manages pausing, and ensures systems update in sync.
+The Game Manager acts as the central coordinator of global state. It tracks time progression, manages pausing, and ensures system updates are in sync.
+#
+
+### UI Management
+![UI Management System](https://github.com/CSG-3523/.github/blob/main/wiki-imgs/campcraft-system-uiManagment.png)
 #
 ### Player Controller
 
