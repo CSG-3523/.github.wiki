@@ -1,4 +1,10 @@
-## Game Design Challenges
-### [GDC 01 - Crafting Game](Crafting-Game)
- - [Concept Document](https://github.com/CSG-3523/.github/wiki/Game-Brief)
- - [System Flow Chart](https://github.com/CSG-3523/.github/wiki/Crafting-Game#star-a-creating-the-main-gameplay-flowcharts)
+
+## 1️⃣Planning (Initial Ideation + Conception)
+
+### 🔎 Research and Analysis
+- [Competitive Analysis]()
+- [Player Persona(s)](https://github.com/CSG-3523/.github/wiki/Player-Persona)
+
+### 📝 Documentation
+- [Concept Document](https://github.com/CSG-3523/.github/wiki/Concept-Document)
+- [Project Charter](https://github.com/CSG-3523/.github/wiki/Project-Charter)
