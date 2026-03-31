@@ -8,6 +8,8 @@ Instead of overwhelming the player, the world is structured into **natural zones
 -   Resource-rich areas
 -   Deeper exploration zones
 
+---
+
 ## Player Navigation
 
 Navigation relies on **environmental cues rather than UI-heavy systems**:
