@@ -90,11 +90,19 @@ Features/InventorySystem/Editor/InventoryInspector.cs | InventoryInspector | CSG
     -   Improves readability: external dependencies are immediately visible.
     -   Maintains consistency across the codebase.
 -   Placement **does not affect compilation or memory usage**.
+-   Order `using` statements by: 
+    - System namespaces (built-in .NET namespaces)
+    - Engine and or Third-party libraries
+    - Project specific namespaces
 
 **Example:**
 ```csharp
-using UnityEngine;
+using System;
 using System.Collections.Generic;
+
+using UnityEngine;
+
+using CSG.Core;
 
 namespace CSG.Inventory.UI
 {
