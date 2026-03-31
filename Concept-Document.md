@@ -1,4 +1,3 @@
- # 📝 Initial Concept Document – Camp Craft
  ## Executive Summary
  ### 📄 Overview
  - **Title:** Camp Craft
