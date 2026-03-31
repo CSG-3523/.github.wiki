@@ -84,7 +84,7 @@
 #
 
 #### 📐Standards and Pipelines
-    - [Version Control Workflow](https://github.com/CSG-3523/.github/wiki/Version-Control-Workflow)
-    - [Asset Naming Conventions](https://github.com/CSG-3523/.github/wiki/Asset-Naming-Conventions)
-    - [Project Organization](https://github.com/CSG-3523/.github/wiki/Project-Organization)
-    - [Coding Standards](https://github.com/CSG-3523/.github/wiki/Coding-Standards)
+- [Version Control Workflow](https://github.com/CSG-3523/.github/wiki/Version-Control-Workflow)
+- [Asset Naming Conventions](https://github.com/CSG-3523/.github/wiki/Asset-Naming-Conventions)
+- [Project Organization](https://github.com/CSG-3523/.github/wiki/Project-Organization)
+- [Coding Standards](https://github.com/CSG-3523/.github/wiki/Coding-Standards)
