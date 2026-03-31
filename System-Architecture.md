@@ -19,3 +19,43 @@ _Camp Craft_ is built on a **network of interacting systems**:
 -   The **Environment System** modifies gameplay through time-of-day and weather, affecting both player and world systems
 
 This design ensures that **systems remain modular for maintainability**, yet the gameplay world feels **dynamic and responsive**, with systems influencing one another in meaningful ways.
+
+---
+
+## Core Systems
+
+### Game Manager
+
+The Game Manager acts as the central coordinator of global state. It tracks time progression, manages pausing, and ensures systems update in sync.
+#
+### Player Controller
+
+Handles movement, camera control, and player-facing interactions. It acts as the bridge between player input and world systems.
+#
+### Interaction System
+
+This system determines _what the player is interacting with_ and _what action is performed_. It uses proximity checks and object interfaces to standardize interactions across all objects.
+#
+### Survival System
+
+Tracks player needs (hunger, thirst, warmth, stamina) and applies **soft penalties** rather than hard failure states. This reinforces the game’s low-stress design.
+#
+### Inventory System
+
+Manages item storage, stacking, and usage. It serves as the central hub connecting resource gathering and crafting.
+#
+### Crafting System
+
+Uses a recipe-based structure to convert resources into tools and upgrades. Crafting progression is tied to player exploration and resource discovery.
+#
+### Environment System
+
+Controls the day/night cycle and weather. These elements influence visibility, survival conditions, and wildlife behavior.
+#
+### Wildlife AI System
+
+Implements behavior-driven animals that react to the player. Instead of combat, interactions are based on proximity, player actions, and environmental context.
+#
+### Save/Load System
+
+Ensures persistence of player progress, inventory, and world state, allowing for long-term progression.
