@@ -1,10 +1,47 @@
 
-## 1️⃣Planning (Initial Ideation + Conception)
-
-### 🔎 Research and Analysis
-- [Competitive Analysis]()
+- [Competitive Analysis](https://github.com/CSG-3523/.github/wiki/Competitive-Analysis)
 - [Player Persona(s)](https://github.com/CSG-3523/.github/wiki/Player-Persona)
-
-### 📝 Documentation
 - [Concept Document](https://github.com/CSG-3523/.github/wiki/Concept-Document)
+- [Pitch Deck](https://github.com/CSG-3523/.github/wiki/Pitch-Deck)
 - [Project Charter](https://github.com/CSG-3523/.github/wiki/Project-Charter)
+- [Project Proposal](https://github.com/CSG-3523/.github/wiki/Project-Proposal)
+
+- [Game Brief](https://github.com/CSG-3523/.github/wiki/Game-Brief)
+  - [Core Gameplay](https://github.com/CSG-3523/.github/wiki/Core-Gameplay)
+  - [Game Objects](https://github.com/CSG-3523/.github/wiki/Game-Objects)
+  - [Levels](https://github.com/CSG-3523/.github/wiki/Levels)
+- [User Experience Brief](https://github.com/CSG-3523/.github/wiki/UX-Brief)
+- [Art Brief](https://github.com/CSG-3523/.github/wiki/Art-Brief)
+  - [Art Technical Notes](https://github.com/CSG-3523/.github/wiki/Art-Technical-Notes)
+  - [Game Atmosphere](https://github.com/CSG-3523/.github/wiki/Game-Atmosphere)
+  - [Color Palette](https://github.com/CSG-3523/.github/wiki/Color-Palette)
+  - [Key Assets](https://github.com/CSG-3523/.github/wiki/Key-Assets)
+  - [Animation & Effects](https://github.com/CSG-3523/.github/wiki/Animation-Effects)
+- [Audio Brief](https://github.com/CSG-3523/.github/wiki/Audio-Brief)
+  - [Audio Technical Notes](https://github.com/CSG-3523/.github/wiki/Audio-Technical-Notes)
+  - [Audio Game Atmosphere](https://github.com/CSG-3523/.github/wiki/Audio-Game-Atmosphere)
+  - [Sound Effects](https://github.com/CSG-3523/.github/wiki/Sound-Effects)
+  - [Dialogue](https://github.com/CSG-3523/.github/wiki/Dialogue)
+- [Technical Brief](https://github.com/CSG-3523/.github/wiki/Tehcnial-Brief)
+  - [Coding Standards](https://github.com/CSG-3523/.github/wiki/Coding-Standards)
+- [Development Standards](https://github.com/CSG-3523/.github/wiki/Development-Standards)
+  - [Version Control Workflow](https://github.com/CSG-3523/.github/wiki/Version-Control-Workflow)
+  - [Asset Naming Conventions](https://github.com/CSG-3523/.github/wiki/Asset-Naming-Conventions)
+  - [Project Organization](https://github.com/CSG-3523/.github/wiki/Project-Organization)
+- [Delieverables](https://github.com/CSG-3523/.github/wiki/Deliverables)
+- [Timeline](https://github.com/CSG-3523/.github/wiki/Timeline) 
+  - [Burndown Chart](https://github.com/CSG-3523/.github/wiki/Burndown Chart)
+
+- [Script Treatment](https://github.com/CSG-3523/.github/wiki/Script-Treatment) 
+  - [Scene Breakdown](https://github.com/CSG-3523/.github/wiki/Scene-Breakdown)
+  - [Player Objectives & Challenges](https://github.com/CSG-3523/.github/wiki/Player-Objectives-Challenges)
+  - [Character Dialogue](https://github.com/CSG-3523/.github/wiki/Character-Dialogue)
+  - [Narrative Feedback](https://github.com/CSG-3523/.github/wiki/Narrative Feedback)
+  - [Quests/Puzzles](https://github.com/CSG-3523/.github/wiki/Quest-Puzzles)
+
+- [Asset List](https://github.com/CSG-3523/.github/wiki/Asset-List) 
+ - [Art Assets](https://github.com/CSG-3523/.github/wiki/Art-Assets) 
+ - [Audio Assets](https://github.com/CSG-3523/.github/wiki/Audio-Assets) 
+ - [Other Assets](https://github.com/CSG-3523/.github/wiki/Other-Assets) 
+
+
