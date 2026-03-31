@@ -8,7 +8,7 @@ Rather than treating systems as isolated features, this architecture emphasizes 
 -   Survival systems shape player decision-making
 
 ---
-## Game Engine & Development Toolsx
+## Game Engine & Development Tools
 The following toolchain prioritizes accessibility for the team while remaining scalable as systems grow in complexity.  
 All systems should be implemented using the specified Unity frameworks to ensure consistency, maintainability, and compatibility across the project.
 
