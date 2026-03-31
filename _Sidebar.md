@@ -9,7 +9,6 @@
 ---
 
 ## 2️⃣ Pre-production
-#
 #### 🎮 Game Design
 - [Game Brief](https://github.com/CSG-3523/.github/wiki/Game-Brief)
   - [Core Gameplay](https://github.com/CSG-3523/.github/wiki/Core-Gameplay)
